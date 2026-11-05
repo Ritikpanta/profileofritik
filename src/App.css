@@ -2488,3 +2488,7 @@ button {
     --h: 260px;
   }
 }
+
+/* the stamp that takes people over to the studio's own site */
+.hero-ck { display: inline-block; margin: 14px 0 4px; padding: 9px 16px 8px; border: 2px solid var(--marker); color: var(--marker); font-weight: 700; font-size: .92rem; letter-spacing: .02em; text-decoration: none; transform: rotate(-1.2deg); transition: background .2s, color .2s, transform .2s; }
+.hero-ck:hover, .hero-ck:focus-visible { background: var(--marker); color: #fff; transform: rotate(0deg); }

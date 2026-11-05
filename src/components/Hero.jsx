@@ -168,6 +168,9 @@ export default function Hero() {
 
         <p className="hero-role">Filmmaker. Writer. Director.</p>
         <p className="hero-founder">Founder of <a href="#chitrakatha">ChitraKatha Production</a></p>
+        <a className="hero-ck" href="https://chitrakathaproduction.com/" target="_blank" rel="noreferrer">
+          Visit ChitraKatha Production
+        </a>
 
         <p className="hero-make">
           I make{" "}
