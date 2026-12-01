@@ -2,6 +2,151 @@
 
 export const films = [
   {
+    "id": "sano-chari",
+    "title": "Sano Chari",
+    "titleNe": "सानो चरी",
+    "kind": "youtube",
+    "embed": "https://www.youtube.com/embed/UEnOKc2CHew",
+    "href": "https://www.youtube.com/watch?v=UEnOKc2CHew",
+    "cover": "https://img.youtube.com/vi/UEnOKc2CHew/maxresdefault.jpg",
+    "ratio": "16/9",
+    "tags": [
+      "story",
+      "lyrics",
+      "director"
+    ],
+    "desc": "Far from home and trapped between study, money and silence, a Nepali international student carries his struggles alone, until small moments start to break him. I wrote the story and the lyrics and directed it. It's our own film at ChitraKatha, and it's out now on YouTube.",
+    "links": [
+      {
+        "label": "listen to the soundtrack",
+        "href": "https://open.spotify.com/album/1ioFmZXpCk2oVf6TKuJflE"
+      }
+    ],
+    "extras": [
+      {
+        "id": "sano-teaser-every-call-home",
+        "title": "Teaser 1, every call home",
+        "kind": "video",
+        "src": "/media/video/sano-teaser-every-call-home.mp4",
+        "loop": "/media/loops/sano-teaser-every-call-home.mp4",
+        "cover": "/media/covers/sano-teaser-every-call-home.webp",
+        "ratio": "16/9",
+        "desc": "Every call home ends with \"I'm fine.\""
+      },
+      {
+        "id": "sano-teaser-what-it-costs",
+        "title": "Teaser 2, what it costs",
+        "kind": "video",
+        "src": "/media/video/sano-teaser-what-it-costs.mp4",
+        "loop": "/media/loops/sano-teaser-what-it-costs.mp4",
+        "cover": "/media/covers/sano-teaser-what-it-costs.webp",
+        "ratio": "16/9",
+        "desc": "No one back home knows what it's really costing him."
+      },
+      {
+        "id": "sano-teaser-ask-them-again",
+        "title": "Teaser 3, ask them again",
+        "kind": "video",
+        "src": "/media/video/sano-teaser-ask-them-again.mp4",
+        "loop": "/media/loops/sano-teaser-ask-them-again.mp4",
+        "cover": "/media/covers/sano-teaser-ask-them-again.webp",
+        "ratio": "16/9",
+        "desc": "When someone says they're fine, ask them again."
+      },
+      {
+        "id": "sano-song-artist",
+        "title": "The song",
+        "kind": "video",
+        "src": "/media/video/sano-chari-artist.mp4",
+        "loop": "/media/loops/sano-chari-artist.mp4",
+        "cover": "/media/covers/sano-chari-artist.webp",
+        "ratio": "16/9",
+        "desc": "The Sano Chari song, artist version. Tapendra Tikhatari sang it, and this version is our thank you to him.",
+        "href": "https://www.youtube.com/watch?v=cvS8oNuc7-I"
+      },
+      {
+        "id": "sano-song-lyrics",
+        "title": "Lyric video",
+        "kind": "youtube",
+        "embed": "https://www.youtube.com/embed/UR6QIZ_8P6k",
+        "cover": "https://img.youtube.com/vi/UR6QIZ_8P6k/maxresdefault.jpg",
+        "ratio": "16/9",
+        "href": "https://www.youtube.com/watch?v=UR6QIZ_8P6k",
+        "desc": "The lyric video for Sano Chari, on the ChitraKatha Production YouTube."
+      },
+      {
+        "id": "sano-lyric-video-out",
+        "title": "Lyrics out",
+        "kind": "video",
+        "src": "/media/video/sano-lyric-video-out.mp4",
+        "loop": "/media/loops/sano-lyric-video-out.mp4",
+        "cover": "/media/covers/sano-lyric-video-out.webp",
+        "ratio": "9/16",
+        "desc": "A late night shoot to tell everyone the lyric video was out."
+      },
+      {
+        "id": "sano-out-now",
+        "title": "Out now",
+        "kind": "video",
+        "src": "/media/video/sano-out-now.mp4",
+        "loop": "/media/loops/sano-out-now.mp4",
+        "cover": "/media/covers/sano-out-now.webp",
+        "ratio": "9/16",
+        "desc": "It's out on YouTube. Watch it, share it, and tell us what you think."
+      },
+      {
+        "id": "sano-out-now-sushil",
+        "title": "With Sushil",
+        "kind": "video",
+        "src": "/media/video/sano-out-now-sushil.mp4",
+        "loop": "/media/loops/sano-out-now-sushil.mp4",
+        "cover": "/media/covers/sano-out-now-sushil.webp",
+        "ratio": "9/16",
+        "desc": "Sushil Shrestha was behind the camera on Sano Chari. Here he tells you it's on YouTube now."
+      },
+      {
+        "id": "sano-go-watch-it",
+        "title": "Go watch it",
+        "kind": "video",
+        "src": "/media/video/sano-go-watch-it.mp4",
+        "loop": "/media/loops/sano-go-watch-it.mp4",
+        "cover": "/media/covers/sano-go-watch-it.webp",
+        "ratio": "9/16",
+        "desc": "It's on YouTube now, so go and watch it."
+      },
+      {
+        "id": "sano-promo-talk",
+        "title": "The promo",
+        "kind": "video",
+        "src": "/media/video/sano-chari-promo.mp4",
+        "loop": "/media/loops/sano-chari-promo.mp4",
+        "cover": "/media/covers/sano-chari-promo.webp",
+        "ratio": "16/9",
+        "desc": "Our promo for Sano Chari, where I talk a bit about how we make our films."
+      },
+      {
+        "id": "sano-365-momo-hub",
+        "title": "365 Momo Hub",
+        "kind": "video",
+        "src": "/media/video/sano-365-momo-hub.mp4",
+        "loop": "/media/loops/sano-365-momo-hub.mp4",
+        "cover": "/media/covers/sano-365-momo-hub.webp",
+        "ratio": "1/1",
+        "desc": "365 Momo Hub was our sponsor on Sano Chari. They backed the film, so we gave them a story of their own. Nepali street food, five minutes from the station."
+      },
+      {
+        "id": "sano-poster",
+        "title": "The poster",
+        "kind": "image",
+        "src": "/media/posters/sano-chari-main-poster.webp",
+        "thumb": "/media/posters/sano-chari-main-poster-sm.webp",
+        "w": 1080,
+        "h": 1350,
+        "desc": "The main poster for Sano Chari."
+      }
+    ]
+  },
+  {
     "id": "junkiri",
     "title": "Junkiri: A Conversation",
     "kind": "youtube",
@@ -139,6 +284,34 @@ export const films = [
 ];
 
 export const sliceOfLife = [
+  {
+    "id": "slice-after-sano-chari",
+    "title": "What after Sano Chari?",
+    "kind": "video",
+    "src": "/media/video/slice-after-sano-chari.mp4",
+    "loop": "/media/loops/slice-after-sano-chari-wide.mp4",
+    "cover": "/media/covers/slice-after-sano-chari-wide.webp",
+    "ratio": "9/16",
+    "tags": [
+      "slice of life",
+      "music"
+    ],
+    "desc": "What comes after Sano Chari? Back to the piano and the studio. We start with the script and the music. If you're in Sydney and want to make something with ChitraKatha, send us a message."
+  },
+  {
+    "id": "slice-third-sketchbook",
+    "title": "My third sketchbook",
+    "kind": "video",
+    "src": "/media/video/slice-third-sketchbook.mp4",
+    "loop": "/media/loops/slice-third-sketchbook.mp4",
+    "cover": "/media/covers/slice-third-sketchbook.webp",
+    "ratio": "16/9",
+    "tags": [
+      "slice of life",
+      "sketchbook"
+    ],
+    "desc": "This is my third sketch copy. Most of my early sketches went in the bin, but the pages that stayed each have a story, like the old couple I saw at a train station, laughing and taking pictures together. I wrote: if laughter were an achievement of old age."
+  },
   {
     "id": "phool-ko-bich-ko-tukra",
     "title": "Phool ko Bich ko Tukra",
@@ -950,6 +1123,16 @@ export const photos = [
 
 export const directorReels = [
   {
+    "id": "dir-sano-chari-set",
+    "title": "On the Sano Chari set",
+    "kind": "video",
+    "src": "/media/video/dir-sano-chari-set.mp4",
+    "loop": "/media/loops/dir-sano-chari-set.mp4",
+    "cover": "/media/covers/dir-sano-chari-set.webp",
+    "ratio": "16/9",
+    "desc": "Behind the scenes of Sano Chari. The clapper, the park bench, and a dog who really wanted to be in the film."
+  },
+  {
     "id": "directing-juhi",
     "title": "Directing Juhi",
     "kind": "video",
@@ -991,6 +1174,111 @@ export const directorReels = [
   }
 ];
 
+// Story to life: pages from the Sano Chari storyboard, and the same pages
+// with the real frames from the shoot laid over the sketches.
+export const storyToLife = [
+  {
+    "id": "story-a",
+    "scene": "Scene A",
+    "note": "An empty room, then Aashuk alone on his bed, his hands shaking.",
+    "sketch": {
+      "id": "story-a-sketch",
+      "title": "Scene A, on paper",
+      "kind": "image",
+      "src": "/media/sketch/story-a-sketch.webp",
+      "thumb": "/media/sketch/story-a-sketch-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "An empty room, then Aashuk alone on his bed, his hands shaking."
+    },
+    "screen": {
+      "id": "story-a-screen",
+      "title": "Scene A, on screen",
+      "kind": "image",
+      "src": "/media/sketch/story-a-screen.webp",
+      "thumb": "/media/sketch/story-a-screen-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "An empty room, then Aashuk alone on his bed, his hands shaking."
+    }
+  },
+  {
+    "id": "story-b",
+    "scene": "Scene B",
+    "note": "Rabin sits next to Aashuk on the bench. Medium shots, a sad feel, cold blue colours.",
+    "sketch": {
+      "id": "story-b-sketch",
+      "title": "Scene B, on paper",
+      "kind": "image",
+      "src": "/media/sketch/story-b-sketch.webp",
+      "thumb": "/media/sketch/story-b-sketch-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "Rabin sits next to Aashuk on the bench. Medium shots, a sad feel, cold blue colours."
+    },
+    "screen": {
+      "id": "story-b-screen",
+      "title": "Scene B, on screen",
+      "kind": "image",
+      "src": "/media/sketch/story-b-screen.webp",
+      "thumb": "/media/sketch/story-b-screen-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "Rabin sits next to Aashuk on the bench. Medium shots, a sad feel, cold blue colours."
+    }
+  },
+  {
+    "id": "story-c",
+    "scene": "Scene C",
+    "note": "One long conversation in a dark room, the shadows getting heavier as it goes.",
+    "sketch": {
+      "id": "story-c-sketch",
+      "title": "Scene C, on paper",
+      "kind": "image",
+      "src": "/media/sketch/story-c-sketch.webp",
+      "thumb": "/media/sketch/story-c-sketch-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "One long conversation in a dark room, the shadows getting heavier as it goes."
+    },
+    "screen": {
+      "id": "story-c-screen",
+      "title": "Scene C, on screen",
+      "kind": "image",
+      "src": "/media/sketch/story-c-screen.webp",
+      "thumb": "/media/sketch/story-c-screen-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "One long conversation in a dark room, the shadows getting heavier as it goes."
+    }
+  },
+  {
+    "id": "story-f",
+    "scene": "Scene F",
+    "note": "Handheld, from the past. The phone call, then Sanjib comes into the story.",
+    "sketch": {
+      "id": "story-f-sketch",
+      "title": "Scene F, on paper",
+      "kind": "image",
+      "src": "/media/sketch/story-f-sketch.webp",
+      "thumb": "/media/sketch/story-f-sketch-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "Handheld, from the past. The phone call, then Sanjib comes into the story."
+    },
+    "screen": {
+      "id": "story-f-screen",
+      "title": "Scene F, on screen",
+      "kind": "image",
+      "src": "/media/sketch/story-f-screen.webp",
+      "thumb": "/media/sketch/story-f-screen-sm.webp",
+      "w": 1080,
+      "h": 1350,
+      "desc": "Handheld, from the past. The phone call, then Sanjib comes into the story."
+    }
+  }
+];
+
 export const reel = [
   "juhi",
   "sano-chari-artist",
@@ -1020,6 +1308,20 @@ export const poemFilms = [
       "poetry film"
     ],
     "desc": "Prem ko Patra means a love letter. It's one of my poems, filmed by the sea, and the first verse of Patra ko Bagaicha."
+  },
+  {
+    "id": "poem-aakashe-devi",
+    "title": "Aakashe Devi",
+    "kind": "video",
+    "src": "/media/video/poem-aakashe-devi.mp4",
+    "loop": "/media/loops/poem-aakashe-devi.mp4",
+    "cover": "/media/covers/poem-aakashe-devi.webp",
+    "ratio": "16/9",
+    "titleNe": "आकाशे देवी",
+    "tags": [
+      "poetry film"
+    ],
+    "desc": "Aakashe Devi, a goddess from the sky. One of my poems, filmed in the glow of diyas. Even the flowers blush when I talk about her, so how could someone from the earth like me ever hope to make her mine?"
   },
   {
     "id": "andhyaro-ko-saathi",
@@ -1061,6 +1363,16 @@ export const clientWork = [
       {
         "label": "A Minute with the Dean",
         "items": [
+          {
+            "id": "dean-week-31",
+            "title": "Episode 31",
+            "kind": "video",
+            "src": "/media/video/dean-week-31.mp4",
+            "loop": "/media/loops/dean-week-31.mp4",
+            "cover": "/media/covers/dean-week-31.webp",
+            "ratio": "9/16",
+            "desc": "The biggest mistake students make? Forgetting to enjoy college. Some of the best things you take away are the people, and it all goes faster than you think."
+          },
           {
             "id": "dean-world-cup",
             "title": "World Cup special",
@@ -1126,6 +1438,16 @@ export const clientWork = [
       {
         "label": "Campus life",
         "items": [
+          {
+            "id": "apic-distress-fest",
+            "title": "Distress Fest",
+            "kind": "video",
+            "src": "/media/video/apic-distress-fest.mp4",
+            "loop": "/media/loops/apic-distress-fest.mp4",
+            "cover": "/media/covers/apic-distress-fest.webp",
+            "ratio": "9/16",
+            "desc": "Distress Fest at APIC and CHS. Music, colouring and a slow afternoon away from study."
+          },
           {
             "id": "apic-graduation-2026",
             "title": "Graduation 2026",
@@ -1791,6 +2113,16 @@ export const clientWork = [
     "groups": [
       {
         "items": [
+          {
+            "id": "promo-365-momo-hub",
+            "title": "365 Momo Hub",
+            "kind": "video",
+            "src": "/media/video/sano-365-momo-hub.mp4",
+            "loop": "/media/loops/sano-365-momo-hub.mp4",
+            "cover": "/media/covers/sano-365-momo-hub.webp",
+            "ratio": "1/1",
+            "desc": "365 Momo Hub backed our film Sano Chari, so we gave them a story of their own. Nepali street food in Parramatta, five minutes from the station."
+          },
           {
             "id": "uw-meet-the-maker",
             "title": "Unique Wholefood, meet the maker",

@@ -34,7 +34,9 @@ The page reads like a notebook, and it leads with the films.
 
 - `src/data/work.js` - every piece of work, with titles and notes. Edit text here.
   - `films` - the films I wrote and directed. The first one is the big one at the top.
+    A film can have `extras` (teasers, songs, promos, posters), shown on a small sideways shelf under it, and `links` (like the soundtrack), shown next to "watch". Sano Chari is the one using both.
   - `sliceOfLife` - the small personal films under "slice of life".
+  - `storyToLife` - the "story to life" pages under "behind the camera": each Sano Chari storyboard page next to the same page with the real frames. The images live in `public/media/sketch/story-*`.
   - `animationProjects`, `sketches`, `posters`, `photos` - set `pick: true` on a photo to circle it on the contact sheet.
   - `poemFilms` - poetry films, shown above the poem pages.
   - `emotionFilms` and `emotionStills` - the "I capture emotions" section. The first film is the big one.

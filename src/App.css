@@ -2021,6 +2021,23 @@ button {
   cursor: pointer;
 }
 .text-link:hover { color: var(--marker); }
+.film-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 26px; margin: 18px 0 0; }
+.film-links .text-link { color: var(--ink); text-decoration: none; }
+.film-links .text-link:hover { color: var(--marker); }
+
+/* the little shelf under a film: its teasers, songs and promos */
+.film-extras { grid-column: 1 / -1; min-width: 0; margin-top: -24px; }
+.film-extras-title { margin: 0; font-family: var(--hand); font-weight: 400; font-size: 1.9rem; line-height: 1; color: var(--biro); }
+.film-extras .shelf { margin-top: 16px; }
+.film-extras .thumb { --h: 210px; }
+.film-extras .thumb-cap { color: var(--pencil); }
+.film-extras .shelf.has-more::after { --shelf-h: 210px; background: linear-gradient(90deg, rgba(235, 232, 225, 0), rgba(235, 232, 225, 0.92)); }
+.film-extras .shelf-arrow { border-color: rgba(28, 27, 29, 0.25); color: var(--ink); }
+.film-extras .shelf-arrow:hover:not(:disabled) { border-color: var(--marker); color: var(--marker); }
+@media (max-width: 760px) {
+  .film-extras .thumb { --h: 170px; }
+  .film-extras .shelf.has-more::after { --shelf-h: 170px; }
+}
 
 .slice { margin-top: clamp(90px, 11vw, 140px); }
 .slice-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 26px; margin-bottom: 36px; }
@@ -2209,9 +2226,24 @@ button {
 .slice-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1000px) { .slice-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .slice-grid--four { grid-template-columns: 1fr 1fr; gap: 28px 14px; } }
+.slice-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 40px clamp(18px, 2.2vw, 32px); }
+@media (max-width: 1000px) { .slice-grid--five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .slice-grid--five { grid-template-columns: 1fr 1fr; gap: 28px 14px; } }
+
+/* story to life: a storyboard page, then the same page with the real frames */
+.slice--story { margin-top: clamp(70px, 9vw, 110px); }
+.story-pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px clamp(32px, 4vw, 64px); }
+.story-pair { min-width: 0; }
+.story-pair-pages { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 10px; }
+.story-arrow { display: block; width: 46px; height: auto; }
+.story-label { display: block; font-family: var(--hand); font-size: 1.35rem; line-height: 1; color: var(--biro); }
+.story-cap { margin: 14px 0 0; max-width: 46ch; font-size: 0.92rem; line-height: 1.6; color: var(--pencil); }
+.story-cap strong { color: var(--ink); font-weight: 700; }
+@media (max-width: 900px) { .story-pairs { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .story-pair-pages { gap: 4px; } .story-arrow { width: 34px; } }
 .poem-films-more {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 48px clamp(28px, 4vw, 56px);
   margin: -30px 0 clamp(70px, 9vw, 110px);
 }
